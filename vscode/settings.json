@@ -102,6 +102,7 @@
   "explorer.openEditors.visible": 1,
   "extensions.ignoreRecommendations": true,
   "files.autoSave": "afterDelay",
+  "files.insertFinalNewline": true,
   "files.simpleDialog.enable": true,
   "files.trimTrailingWhitespace": true,
   "git.blame.editorDecoration.enabled": false,
@@ -147,7 +148,7 @@
     "editor.fontFamily",
     "markdown.preview.fontFamily"
   ],
-  "terminal.integrated.defaultLocation": "editor",
+  "terminal.integrated.defaultLocation": "view",
   "terminal.integrated.defaultProfile.osx": "nushell",
   "terminal.integrated.fontRendering": "grayscale",
   "terminal.integrated.macOptionIsMeta": true,

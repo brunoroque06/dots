@@ -30,6 +30,11 @@
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
+    "command": "editor.action.clipboardPasteAction",
+    "key": "space p",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+  },
+  {
     "command": "editor.action.commentLine",
     "key": "ctrl+c",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
@@ -95,6 +100,11 @@
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
+    "command": "editor.action.referenceSearch.trigger",
+    "key": "space h",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+  },
+  {
     "command": "editor.action.rename",
     "key": "space r",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
@@ -119,10 +129,6 @@
     "key": "alt+i",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
-  // {
-  //   "command": "editor.action.startFindReplaceAction",
-  //   "key": "cmd+r"
-  // },
   {
     "command": "editor.action.triggerSuggest",
     "key": "ctrl+x",
@@ -130,12 +136,12 @@
   },
   {
     "command": "editor.action.wordHighlight.next",
-    "key": "alt-n",
+    "key": "alt+n",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
     "command": "editor.action.wordHighlight.prev",
-    "key": "alt-p",
+    "key": "alt+p",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
@@ -252,7 +258,7 @@
     "when": "editorTextFocus && dance.mode == 'helix/normal' || chatInputHasFocus || terminalEditorFocus"
   },
   {
-    "command": "workbench.action.createTerminalEditor",
+    "command": "workbench.action.terminal.toggleTerminal",
     "key": "ctrl+`"
   },
   {
@@ -368,6 +374,11 @@
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
+    "command": "workbench.action.showCommands",
+    "key": "space shift+/",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+  },
+  {
     "command": "workbench.action.splitEditorDown",
     "key": "ctrl+w s",
     "when": "editorTextFocus && dance.mode == 'helix/normal' || chatInputHasFocus || terminalEditorFocus"
@@ -376,5 +387,15 @@
     "command": "workbench.action.splitEditorRight",
     "key": "ctrl+w v",
     "when": "editorTextFocus && dance.mode == 'helix/normal' || chatInputHasFocus || terminalEditorFocus"
+  },
+  {
+    "command": "workbench.actions.view.problems",
+    "key": "space d",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+  },
+  {
+    "command": "workbench.view.explorer",
+    "key": "space e",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
   }
 ]
