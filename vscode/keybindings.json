@@ -51,7 +51,7 @@
   },
   {
     "command": "editor.action.inlineSuggest.commit",
-    "key": "tab",
+    "key": "alt+tab",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
@@ -119,10 +119,10 @@
     "key": "alt+i",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
-  {
-    "command": "editor.action.startFindReplaceAction",
-    "key": "cmd+r"
-  },
+  // {
+  //   "command": "editor.action.startFindReplaceAction",
+  //   "key": "cmd+r"
+  // },
   {
     "command": "editor.action.triggerSuggest",
     "key": "ctrl+x",
@@ -136,11 +136,6 @@
   {
     "command": "editor.action.wordHighlight.prev",
     "key": "alt-p",
-    "when": "editorTextFocus && dance.mode == 'helix/normal'"
-  },
-  {
-    "command": "editor.debug.action.toggleBreakpoint",
-    "key": "space b",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
@@ -234,7 +229,7 @@
       ]
     },
     "command": "runCommands",
-    "key": "cmd+shift+h"
+    "key": "cmd+k h"
   },
   {
     "command": "search.action.focusNextSearchResult",
@@ -245,14 +240,6 @@
     "command": "search.action.focusPreviousSearchResult",
     "key": "[ q",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
-  },
-  {
-    "command": "search.action.openNewEditor",
-    "key": "cmd+shift+f"
-  },
-  {
-    "command": "workbench.action.chat.openInEditor",
-    "key": "cmd+shift+i"
   },
   {
     "command": "workbench.action.closeEditorsAndGroup",
@@ -266,42 +253,7 @@
   },
   {
     "command": "workbench.action.createTerminalEditor",
-    "key": "cmd+t"
-  },
-  {
-    "command": "workbench.action.debug.continue",
-    "key": "cmd+shift+right",
-    "when": "inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.restart",
-    "key": "cmd+left",
-    "when": "inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.selectandstart",
-    "key": "cmd+d",
-    "when": "!inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.stepInto",
-    "key": "cmd+down",
-    "when": "inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.stepOut",
-    "key": "cmd+up",
-    "when": "inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.stepOver",
-    "key": "cmd+right",
-    "when": "inDebugMode"
-  },
-  {
-    "command": "workbench.action.debug.stop",
-    "key": "cmd+d",
-    "when": "inDebugMode"
+    "key": "ctrl+`"
   },
   {
     "command": "workbench.action.files.openFileFolder",
@@ -344,10 +296,6 @@
   },
   {
     "command": "workbench.action.gotoSymbol",
-    "key": "cmd+s"
-  },
-  {
-    "command": "workbench.action.gotoSymbol",
     "key": "space s",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
@@ -377,8 +325,7 @@
   },
   {
     "command": "workbench.action.navigateBack",
-    "key": "ctrl+o",
-    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+    "key": "ctrl+o"
   },
   {
     "command": "workbench.action.navigateForward",
@@ -386,8 +333,7 @@
   },
   {
     "command": "workbench.action.navigateForward",
-    "key": "ctrl+i",
-    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+    "key": "ctrl+i"
   },
   {
     "command": "workbench.action.openGlobalKeybindingsFile",
@@ -403,28 +349,23 @@
   },
   {
     "command": "workbench.action.quickOpen",
-    "key": "cmd+o"
-  },
-  {
-    "command": "workbench.action.quickTextSearch",
-    "key": "cmd+f",
+    "key": "space f",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
-    "command": "workbench.action.replaceInFiles",
-    "key": "cmd+r"
+    "command": "workbench.action.quickTextSearch",
+    "key": "space /",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
     "command": "workbench.action.showAllEditorsByMostRecentlyUsed",
-    "key": "cmd+b"
+    "key": "space b",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
     "command": "workbench.action.showAllSymbols",
-    "key": "cmd+shift+s"
-  },
-  {
-    "command": "workbench.action.showCommands",
-    "key": "cmd+k"
+    "key": "space shift+s",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
     "command": "workbench.action.splitEditorDown",
@@ -435,10 +376,5 @@
     "command": "workbench.action.splitEditorRight",
     "key": "ctrl+w v",
     "when": "editorTextFocus && dance.mode == 'helix/normal' || chatInputHasFocus || terminalEditorFocus"
-  },
-  {
-    "command": "workbench.action.terminal.split",
-    "key": "cmd+d",
-    "when": "terminalFocus"
   }
 ]
