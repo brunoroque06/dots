@@ -30,6 +30,7 @@ $env.PROMPT_COMMAND = {||
     let status = if $ans == null or $ans.exit_code == 0 { $col_pri } else { $col_err }
     let venv = if 'PATH_BCK' in $env { ' *' } else { '' }
     let dir = match $env.PWD {
+        $pwd if $pwd == '/' => '/'
         $pwd if $pwd == $nu.home-dir => '~'
         $pwd => ($pwd | path basename)
     }
