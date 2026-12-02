@@ -30,7 +30,7 @@ sw = switch
 helper = osxkeychain
 
 [core]
-pager = /opt/homebrew/opt/git/share/git-core/contrib/diff-highlight/diff-highlight | less -R
+pager = /opt/homebrew/opt/git/share/git-core/contrib/diff-highlight/diff-highlight | less
 
 [diff]
 algorithm = histogram

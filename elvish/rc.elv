@@ -31,7 +31,7 @@ set paths = [
 var _paths = $nil
 
 set-env EDITOR /opt/homebrew/bin/hx
-set-env LESS '-i --incsearch -m'
+set-env LESS '-FRim --incsearch'
 set-env PAGER /opt/homebrew/bin/less
 # set-env REQUESTS_CA_BUNDLE $E:HOME/.proxyman/proxyman-ca.pem # proxyman with python
 set-env RIPGREP_CONFIG_PATH $E:HOME/.config/ripgreprc

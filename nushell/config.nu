@@ -15,7 +15,7 @@ $env.PATH = [
 
 $env.CARAPACE_COLOR = 0
 $env.EDITOR = 'hx'
-$env.LESS = '-i --incsearch -m'
+$env.LESS = '-FRim --incsearch'
 $env.LS_COLORS = 'di=34:fi=30:ex=31:ln=30'
 $env.PAGER = '/opt/homebrew/bin/less'
 $env.RIPGREP_CONFIG_PATH = ($env.HOME)/.config/ripgreprc

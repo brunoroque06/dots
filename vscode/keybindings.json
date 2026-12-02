@@ -57,7 +57,7 @@
   {
     "command": "editor.action.inlineSuggest.commit",
     "key": "alt+tab",
-    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+    "when": "editorTextFocus"
   },
   {
     "command": "editor.action.inlineSuggest.hide",
@@ -218,11 +218,6 @@
     "command": "git.openChange",
     "key": "space g",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
-  },
-  {
-    "command": "mssql.runQuery",
-    "key": "shift+enter",
-    "when": "editorTextFocus && editorLangId == 'sql'"
   },
   {
     "args": {
@@ -391,6 +386,11 @@
   {
     "command": "workbench.actions.view.problems",
     "key": "space d",
+    "when": "editorTextFocus && dance.mode == 'helix/normal'"
+  },
+  {
+    "command": "workbench.view.scm",
+    "key": "space g",
     "when": "editorTextFocus && dance.mode == 'helix/normal'"
   },
   {
