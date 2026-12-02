@@ -18,6 +18,7 @@ lo = log --oneline
 lr = log --raw
 p = push
 pu = pull
+pur = pull --rebase
 r = restore
 rp = restore -p
 rps = restore -p --staged

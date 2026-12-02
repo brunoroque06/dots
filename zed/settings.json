@@ -75,7 +75,7 @@
           }
         }
       ],
-      "language_servers": ["pyrefly"]
+      "language_servers": ["ruff", "ty"]
     }
   },
   "lsp": {

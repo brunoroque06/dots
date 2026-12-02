@@ -1,6 +1,3 @@
-[language-server.pyrefly.config.pyrefly]
-diagnosticMode = "workspace"
-
 [language-server.rust-analyzer.config]
 check.command = "clippy"
 
@@ -41,7 +38,7 @@ language-servers = ["harper-ls"]
 [[language]]
 name = "python"
 formatter = { command = "ruff", args = ["format", "-"] }
-language-servers = ["pyrefly", "ruff"]
+language-servers = ["ruff", "ty"]
 
 [[language]]
 name = "scss"
