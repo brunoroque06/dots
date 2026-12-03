@@ -20,6 +20,7 @@
       "] g": "editor::GoToNextChange",
       "cmd-.": "editor::ToggleCodeActions",
       "space =": "editor::Format",
+      "space D": "diagnostics::Deploy",
       "g f": "editor::OpenUrl"
     },
     "context": "Editor && vim_mode == helix_normal"
