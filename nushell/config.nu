@@ -11,6 +11,7 @@ $env.PATH = [
     /sbin
     ($env.HOME)/.cargo/bin
     ($env.HOME)/.dotnet/tools
+    ($env.HOME)/go/bin
 ]
 
 $env.CARAPACE_COLOR = 0

@@ -42,4 +42,6 @@ u = [":echo %sh{pkg --position %{cursor_line}:%{cursor_column} %{buffer_name}}",
 U = [":echo %sh{pkg %{buffer_name}}", ":reload"]
 
 [keys.normal."\\".s]
-f = "@]f<A-a>:sort<ret>"
+r = [":write", ":! sqlcmd -C --ascii -i %{buffer_name}"]
+R = [":write", ":open %sh{sqlcmd -C --ascii -i %{buffer_name} o> /tmp/sql-result.txt; echo /tmp/sql-result.txt}"]
+# f = "@]f<A-a>:sort<ret>"

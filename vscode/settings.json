@@ -146,10 +146,6 @@
   "ruff.organizeImports": true,
   "scm.alwaysShowRepositories": true,
   "search.smartCase": true,
-  "settingsSync.ignoredSettings": [
-    "editor.fontFamily",
-    "markdown.preview.fontFamily"
-  ],
   "terminal.integrated.defaultLocation": "view",
   "terminal.integrated.defaultProfile.osx": "nushell",
   "terminal.integrated.fontRendering": "grayscale",

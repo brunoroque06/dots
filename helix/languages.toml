@@ -1,6 +1,13 @@
 [language-server.rust-analyzer.config]
 check.command = "clippy"
 
+[language-server.sqls]
+command = "sqls"
+
+[language-server.sqruff]
+command = "sqruff"
+args = ["lsp"]
+
 harper-ls = { command = "harper-ls", args = ["--stdio"] }
 
 [[language]]
@@ -46,7 +53,11 @@ formatter = { command = "prettier", args = ["--parser", "scss"] }
 
 [[language]]
 name = "sql"
-formatter = { command = "pg_format" }
+formatter = { command = "sqruff", args = ["fix", "-"] }
+language-servers = [
+  "sqruff",
+  { name = "sqls", except-features = ["format"] },
+]
 
 [[language]]
 name = "typescript"

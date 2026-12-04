@@ -18,6 +18,8 @@ config:
 	mkdir -p ~/.config/rift
 	ln -fs $(CURDIR)/rift/config.toml ~/.config/rift/config.toml
 	ln -fs $(CURDIR)/ripgrep/ripgreprc ~/.config/ripgreprc
+	mkdir -p ~/.config/sqruff
+	ln -fs $(CURDIR)/sqruff/.sqruff ~/.config/sqruff/.sqruff
 	mkdir -p ~/Library/Application\ Support/Code/User/snippets
 	ln -fs $(CURDIR)/vscode/keybindings.json ~/Library/Application\ Support/Code/User/keybindings.json
 	ln -fs $(CURDIR)/vscode/settings.json ~/Library/Application\ Support/Code/User/settings.json
