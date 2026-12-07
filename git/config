@@ -28,7 +28,11 @@ sh = show
 sw = switch
 
 [credential]
-helper = osxkeychain
+azreposCredentialType = oauth
+helper = manager
+
+[credential "https://dev.azure.com"]
+useHttpPath = true
 
 [core]
 pager = /opt/homebrew/opt/git/share/git-core/contrib/diff-highlight/diff-highlight | less
@@ -71,4 +75,3 @@ enabled = true
 [user]
 email = brunoroque06@gmail.com
 name = Bruno Roque
-

@@ -7,6 +7,7 @@ config:
 	ln -fs $(CURDIR)/elvish/rc.elv ~/.config/elvish/rc.elv
 	ln -fs $(CURDIR)/ghostty/config ~/Library/Application\ Support/com.mitchellh.ghostty/config
 	mkdir -p ~/.config/git
+	touch ~/.gitconfig # so that git writes on this file
 	ln -fs $(CURDIR)/git/config ~/.config/git/config
 	mkdir -p ~/.config/helix
 	ln -fs $(CURDIR)/helix/config.toml ~/.config/helix/config.toml
