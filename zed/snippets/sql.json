@@ -1,6 +1,6 @@
 {
   "count": {
-    "prefix": "count",
+    "prefix": "cou",
     "body": [
       "select count(*)",
       "from dbo.${1:table}",
@@ -8,7 +8,7 @@
     ]
   },
   "select": {
-    "prefix": "select",
+    "prefix": "sel",
     "body": ["select top 8 *", "from dbo.${1:table}$0", "order by Id desc;"]
   }
 }

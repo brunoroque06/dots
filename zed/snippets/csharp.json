@@ -4,11 +4,11 @@
     "body": ["${1:void} ${2:Name}(${3})", "{", "    $0", "}"]
   },
   "guard null": {
-    "prefix": "guard",
+    "prefix": "gua",
     "body": ["ArgumentNullException.ThrowIfNull(${1:value});$0"]
   },
   "interface": {
-    "prefix": "inter",
+    "prefix": "int",
     "body": ["public interface I${1:Name}", "{", "    $0", "}"]
   },
   "log": {
@@ -16,7 +16,7 @@
     "body": ["logger.Info(\"${1:Message} {${2:Arg}}\", ${3:arg});$0"]
   },
   "nullable enable": {
-    "prefix": "null",
+    "prefix": "nul",
     "body": ["#nullable enable$0"]
   },
   "switch": {
