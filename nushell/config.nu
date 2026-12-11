@@ -30,7 +30,7 @@ let col_sel = $'($col_acc)_reverse'
 $env.PROMPT_COMMAND = {||
     let status = if $ans == null or $ans.exit_code == 0 { $col_pri } else { $col_err }
     let venv = if 'PATH_BCK' in $env { ' *' } else { '' }
-    let prod = if $env.PROD? == true { $' (ansi red_reverse) prod (ansi reset)' } else { '' }
+    let prod = if $env.PROD? == true { $'(ansi red) !(ansi reset)' } else { '' }
     let dir = match $env.PWD {
         $pwd if $pwd == '/' => '/'
         $pwd if $pwd == $nu.home-dir => '~'
