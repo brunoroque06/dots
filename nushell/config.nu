@@ -30,7 +30,7 @@ let col_sel = $'($col_acc)_reverse'
 $env.PROMPT_COMMAND = {||
     let status = if $ans == null or $ans.exit_code == 0 { $col_pri } else { $col_err }
     let venv = if 'PATH_BCK' in $env { ' *' } else { '' }
-    let prod = if ($env.PROD? == true) { $' (ansi red_reverse) prod (ansi reset)' } else { '' }
+    let prod = if $env.PROD? == true { $' (ansi red_reverse) prod (ansi reset)' } else { '' }
     let dir = match $env.PWD {
         $pwd if $pwd == '/' => '/'
         $pwd if $pwd == $nu.home-dir => '~'
@@ -348,14 +348,14 @@ $env.config.keybindings = (
         match $b.name {
             help_menu => {
                 name: help_menu
-                modifier: control
+                modifier: alt
                 keycode: char_h
                 mode: [emacs]
                 event: {send: menu, name: help_menu}
             }
             ide_completion_menu => {
                 name: ide_completion_menu
-                modifier: control
+                modifier: alt
                 keycode: char_j
                 mode: [emacs]
                 event: {send: menu, name: ide_completion_menu}
@@ -368,22 +368,22 @@ $env.config.keybindings = (
 $env.config.keybindings ++= [
     {
         name: cmd_edit
-        modifier: control
-        keycode: char_t
+        modifier: alt
+        keycode: char_e
         mode: [emacs]
         event: {send: executehostcommand, cmd: 'cmd-edit'}
     }
     {
         name: cmd_last
-        modifier: control
-        keycode: char_o
+        modifier: alt
+        keycode: char_.
         mode: [emacs]
         event: {send: executehostcommand, cmd: 'cmd-last-insert'}
     }
     {
         name: dir_history
-        modifier: control
-        keycode: char_l
+        modifier: alt
+        keycode: char_c
         mode: [emacs]
         event: {send: executehostcommand, cmd: 'cd-history'}
     }

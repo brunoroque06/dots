@@ -126,6 +126,7 @@
     "show": false
   },
   "terminal": {
+    "option_as_meta": true,
     "shell": {
       "program": "/opt/homebrew/bin/nu"
     }
