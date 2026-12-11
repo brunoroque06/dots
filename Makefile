@@ -12,7 +12,7 @@ config:
 	mkdir -p ~/.config/helix
 	ln -fs $(CURDIR)/helix/config.toml ~/.config/helix/config.toml
 	ln -fs $(CURDIR)/helix/languages.toml ~/.config/helix/languages.toml
-	mkdir -p ~/.config/nushell
+	mkdir -p ~/Library/Application\ Support/nushell
 	ln -fs $(CURDIR)/nushell/config.nu ~/Library/Application\ Support/nushell/config.nu
 	ln -fs $(CURDIR)/psql/.pg_format ~/.pg_format
 	ln -fs $(CURDIR)/psql/.psqlrc ~/.psqlrc
@@ -44,6 +44,7 @@ unconfig:
 	rm ~/.psqlrc
 	rm ~/.config/rift/config.toml
 	rm ~/.config/ripgreprc
+	rm ~/.config/sqruff/.sqruff
 	rm ~/Library/Application\ Support/Code/User/keybindings.json
 	rm ~/Library/Application\ Support/Code/User/settings.json
 	rm ~/Library/Application\ Support/Code/User/snippets/csharp.json
@@ -51,6 +52,7 @@ unconfig:
 	rm ~/Library/Application\ Support/nushell/config.nu
 	rm ~/.config/zed/keymap.json
 	rm ~/.config/zed/settings.json
+	rm ~/.config/zed/tasks.json
 	rm ~/.config/zed/snippets/csharp.json
 	rm ~/.config/zed/snippets/sql.json
 
