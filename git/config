@@ -20,6 +20,8 @@ p = push
 pu = pull
 pur = pull --rebase
 r = restore
+rb = rebase
+rbi = rebase -i
 rp = restore -p
 rps = restore -p --staged
 rs = restore --staged
@@ -42,11 +44,7 @@ algorithm = histogram
 colorMoved = dimmed-zebra
 colorMovedWS = allow-indentation-change
 mnemonicPrefix = true
-renames = copies
-tool = code
-
-[difftool "code"]
-cmd = code -d -w $LOCAL $REMOTE
+tool = vscode
 
 [help]
 autocorrect = prompt
@@ -60,11 +58,7 @@ singleKey = true
 
 [merge]
 conflictstyle = zdiff3
-tool = code
-
-[mergetool "code"]
-cmd = code -m -w $REMOTE $LOCAL $BASE $MERGED
-keepBackup = false
+tool = vscode
 
 [push]
 autoSetupRemote = true
