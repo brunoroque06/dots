@@ -78,6 +78,11 @@ install:
 	brew doctor
 
 macos:
+	# Appearance
+	defaults write -g AppleAccentColor -int 4
+	defaults write -g AppleIconAppearanceTheme -string "TintedAutomatic"
+	defaults write -g NSGlassTintAmount -float 1
+
 	# Dock
 	defaults write com.apple.dock autohide -bool true
 	defaults write com.apple.dock autohide-delay -float 0
