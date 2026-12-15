@@ -7,8 +7,6 @@ font-style = Regular
 font-style-bold = Medium
 macos-option-as-alt = true
 macos-titlebar-style = tabs
-quick-terminal-position = right
-quick-terminal-size = 33%,100%
 shell-integration-features = no-cursor
 unfocused-split-opacity = 1
 theme = GitHub Light Default
@@ -21,6 +19,5 @@ keybind = page_down=scroll_page_down
 keybind = page_up=scroll_page_up
 keybind = super+-=decrease_font_size:4
 keybind = super+==increase_font_size:4
-keybind = super+k=toggle_command_palette
 keybind = super+shift+,=move_tab:-1
 keybind = super+shift+.=move_tab:1

@@ -99,6 +99,14 @@ macos:
 	defaults write -g NSAutomaticInlinePredictionEnabled -bool false
 	defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
 
+	# Rex
+	defaults write com.superlogical.rex Workspace.terminalFontName -string "M PLUS 1 Code"
+	defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 14
+	defaults write com.superlogical.rex Workspace.terminalOptionKeyBehavior -string "actsAsAlt"
+	defaults write com.superlogical.rex Workspace.terminalStartupCommand -string "/opt/homebrew/bin/nu"
+	defaults write com.superlogical.rex Workspace.terminalCursorBlinkUsesCustomInterval -bool false
+	defaults write com.superlogical.rex Workspace.terminalCursorBlinkIntervalMilliseconds -int 0
+
 	# Safari
 	defaults write com.apple.Safari IncludeDevelopMenu -bool true
 	defaults write com.apple.Safari ShowStandaloneTabBar -bool false
