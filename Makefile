@@ -16,6 +16,8 @@ config:
 	ln -fs $(CURDIR)/nushell/config.nu ~/Library/Application\ Support/nushell/config.nu
 	ln -fs $(CURDIR)/psql/.pg_format ~/.pg_format
 	ln -fs $(CURDIR)/psql/.psqlrc ~/.psqlrc
+	mkdir -p ~/.config/containers
+	ln -fs $(CURDIR)/podman/containers.conf ~/.config/containers/containers.conf
 	mkdir -p ~/.config/rift
 	ln -fs $(CURDIR)/rift/config.toml ~/.config/rift/config.toml
 	ln -fs $(CURDIR)/ripgrep/ripgreprc ~/.config/ripgreprc
@@ -42,6 +44,7 @@ unconfig:
 	rm ~/.config/helix/languages.toml
 	rm ~/.pg_format
 	rm ~/.psqlrc
+	rm ~/.config/containers/containers.conf
 	rm ~/.config/rift/config.toml
 	rm ~/.config/ripgreprc
 	rm ~/.config/sqruff/.sqruff
