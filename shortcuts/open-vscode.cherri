@@ -1,0 +1,5 @@
+#define from search
+#define mac true
+#define name Open VS Code
+
+openApp("com.microsoft.VSCode")

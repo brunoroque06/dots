@@ -244,6 +244,10 @@ def app-ls [] {
 def app-id [app: path@"app-ls"] {
     ^mdls -name kMDItemCFBundleIdentifier $app
 }
+def shortcuts-open [] {
+    ls *.cherri | each {|f| cherri $f.name --open; input "Press Enter to continue..." }
+    rm *.shortcut
+}
 
 # packages
 def pkg-su [] {

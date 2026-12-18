@@ -1,0 +1,5 @@
+#define from search
+#define mac true
+#define name Open Safari
+
+openApp("com.apple.Safari")
