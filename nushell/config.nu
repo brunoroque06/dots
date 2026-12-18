@@ -28,15 +28,16 @@ let col_pri = 'blue'
 let col_sel = $'($col_acc)_reverse'
 
 $env.PROMPT_COMMAND = {||
-    let status = if $ans == null or $ans.exit_code == 0 { $col_pri } else { $col_err }
-    let venv = if 'PATH_BCK' in $env { ' *' } else { '' }
-    let prod = if $env.PROD? == true { $'(ansi red) !(ansi reset)' } else { '' }
     let dir = match $env.PWD {
         $pwd if $pwd == '/' => '/'
         $pwd if $pwd == $nu.home-dir => '~'
         $pwd => ($pwd | path basename)
     }
-    $'(ansi $'($status)_reverse') (ansi reset)($venv)($prod)(ansi $col_pri) ($dir)(ansi reset) '
+    let dur = if $ans == null or $ans.duration < 5sec { '' } else { $'(ansi yellow)(($ans.duration // 1sec) * 1sec) ' }
+    let status = if $ans == null or $ans.exit_code == 0 { $col_pri } else { $col_err }
+    let prod = if $env.PROD? == true { $'(ansi red) !' } else { '' }
+    let venv = if 'PATH_BCK' in $env { ' *' } else { '' }
+    $'(ansi $'($status)_reverse') (ansi reset)($venv)($prod)(ansi $col_pri) ($dir) ($dur)(ansi reset)'
 }
 $env.PROMPT_COMMAND_RIGHT = ''
 $env.PROMPT_INDICATOR = $'(ansi $col_acc)>(ansi reset) '

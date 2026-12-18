@@ -78,7 +78,6 @@ c1 = "Alt + Shift"
 "c0 + 3" = { switch_to_workspace = 2 }
 "c0 + 4" = { switch_to_workspace = 3 }
 "c0 + B" = { set_workspace_layout = { mode = "bsp" } }
-"c0 + Enter" = { "exec" = ["/bin/bash", "-c", "open -na ghostty.app"] }
 "c0 + Equal" = { resize_window_by = { amount = 0.16 } }
 "c0 + F" = "toggle_fullscreen_within_gaps"
 "c0 + H" = { move_focus = "left" }
