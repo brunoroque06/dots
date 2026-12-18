@@ -1,5 +1,5 @@
 #define from search
 #define mac true
-#define name Open VS Code
+#define name Open VSCode
 
 openApp("com.microsoft.VSCode")

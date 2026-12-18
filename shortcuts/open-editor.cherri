@@ -1,5 +1,5 @@
 #define from search
 #define mac true
-#define name Open Zed
+#define name Open Editor
 
 openApp("dev.zed.Zed")
